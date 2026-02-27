@@ -1,0 +1,7 @@
+BSSID               Ch  dBm  WPS  Lck  Vendor    ESSID
+--------------------------------------------------------------------------------
+20:89:8A:E6:B3:AA    1  -80  1.0  No   RalinkTe  JioFiber-ar2.4
+8C:13:E2:0D:7F:58    5  -74  2.0  No   RealtekS  keralavision(mohanan)
+8C:C7:C3:84:D5:A5    5  -88  2.0  No   RealtekS  keralavision
+B4:86:18:36:1E:81    6  -70  2.0  No   RealtekS  AnoopBhasi-2.4
+8C:C7:C3:F9:5B:07    9  -80  2.0  No   RealtekS  keralavision
